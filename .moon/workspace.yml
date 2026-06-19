@@ -1,0 +1,30 @@
+projects:
+  globFormat: "source-path"
+  globs:
+    - "apps/*"
+    - "packages/*"
+    - "services/*"
+    - "tools/*"
+
+constraints:
+  enforceLayerRelationships: true
+
+codeowners:
+  sync: false
+  globalPaths:
+    "*": ["@thomas-carter"]
+
+vcs:
+  provider: "github"
+  defaultBranch: "main"
+
+pipeline:
+  installDependencies: true
+  cacheLifetime: "7 days"
+
+hasher:
+  warnOnMissingInputs: false
+
+generator:
+  templates:
+    - "./tools/generators/templates"

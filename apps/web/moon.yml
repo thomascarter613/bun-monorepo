@@ -1,0 +1,28 @@
+$schema: application
+language: typescript
+
+tasks:
+  dev:
+    command: bun --bun vite dev
+
+  build:
+    command: bun --bun vite build
+    inputs:
+      - "src/**/*"
+      - "app/**/*"
+      - "public/**/*"
+      - "package.json"
+      - "tsconfig.json"
+      - "vite.config.ts"
+
+  typecheck:
+    command: tsc -p tsconfig.json --noEmit
+
+  test:
+    command: vitest run
+
+  lint:
+    command: biome lint .
+
+  format:
+    command: biome format --write .

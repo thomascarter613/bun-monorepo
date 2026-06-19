@@ -1,0 +1,7 @@
+# Nx is generator-only in this repo. moon owns tasks and graph.
+.moon/cache
+node_modules
+coverage
+dist
+build
+reports

@@ -1,0 +1,45 @@
+{
+  "name": "@repo/web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate-routes": "tsr generate",
+    "dev": "bun --bun vite dev --port 3000",
+    "build": "bun --bun vite build",
+    "preview": "bun --bun vite preview",
+    "start": "bun run .output/server/index.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "lint": "biome lint .",
+    "format": "biome format --write ."
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.18",
+    "@tanstack/router-plugin": "^1.133.21",
+    "@tanstack/solid-query-devtools": "latest",
+    "@tanstack/solid-router-devtools": "latest",
+    "@tanstack/solid-router-ssr-query": "latest",
+    "tailwindcss": "^4.1.18",
+    "@tanstack/solid-query": "catalog:web-solid",
+    "@tanstack/solid-router": "catalog:web-solid",
+    "@tanstack/solid-start": "catalog:web-solid",
+    "solid-js": "catalog:web-solid"
+  },
+  "devDependencies": {
+    "@solidjs/testing-library": "^0.8.10",
+    "@tanstack/devtools-vite": "latest",
+    "@tanstack/router-cli": "^1.133.21",
+    "jsdom": "^28.1.0",
+    "@types/node": "catalog:",
+    "typescript": "catalog:",
+    "vite": "catalog:web-solid",
+    "vite-plugin-solid": "catalog:web-solid",
+    "vitest": "catalog:"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "lightningcss"
+    ]
+  }
+}

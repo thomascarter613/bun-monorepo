@@ -1,0 +1,58 @@
+fileGroups:
+  sources:
+    - "src/**/*"
+    - "types/**/*"
+  tests:
+    - "**/*.test.ts"
+    - "**/*.spec.ts"
+    - "**/*.test.tsx"
+    - "**/*.spec.tsx"
+  configs:
+    - "package.json"
+    - "tsconfig.json"
+    - "moon.yml"
+
+taskOptions:
+  retryCount: 0
+  cache: true
+
+tasks:
+  dev:
+    command: "bun run dev"
+    options:
+      cache: false
+
+  build:
+    command: "bun run build"
+    inputs:
+      - "@group(sources)"
+      - "@group(configs)"
+    outputs:
+      - "dist"
+
+  typecheck:
+    command: "bun run typecheck"
+    inputs:
+      - "@group(sources)"
+      - "@group(tests)"
+      - "@group(configs)"
+
+  test:
+    command: "bun run test"
+    inputs:
+      - "@group(sources)"
+      - "@group(tests)"
+      - "@group(configs)"
+    outputs:
+      - "coverage"
+
+  lint:
+    command: "bun run lint"
+    inputs:
+      - "@group(sources)"
+      - "@group(configs)"
+
+  format:
+    command: "bun run format"
+    options:
+      cache: false

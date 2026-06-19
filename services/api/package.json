@@ -1,0 +1,29 @@
+{
+  "name": "@repo/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "build": "tsup",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run --passWithNoTests",
+    "lint": "biome lint .",
+    "format": "biome format --write ."
+  },
+  "dependencies": {
+    "@repo/cache": "workspace:*",
+    "@repo/config": "workspace:*",
+    "@repo/db": "workspace:*",
+    "@repo/graphql": "workspace:*",
+    "@repo/logger": "workspace:*",
+    "@repo/nosql": "workspace:*",
+    "@repo/rest": "workspace:*",
+    "elysia": "catalog:api",
+    "graphql": "catalog:api",
+    "graphql-yoga": "catalog:api"
+  }
+}

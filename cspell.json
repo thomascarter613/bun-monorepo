@@ -1,0 +1,21 @@
+{
+  "version": "0.2",
+  "language": "en",
+  "words": [
+    "biomejs",
+    "commitlint",
+    "devcontainer",
+    "devcontainers",
+    "gitleaks",
+    "lefthook",
+    "moonrepo",
+    "openapi",
+    "playwright",
+    "prototools",
+    "syncpack",
+    "typedoc",
+    "tsup",
+    "vitest"
+  ],
+  "ignorePaths": ["node_modules", "dist", "build", "coverage", "reports", "bun.lock"]
+}

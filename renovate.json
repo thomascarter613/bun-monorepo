@@ -1,0 +1,24 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended", ":dependencyDashboard", ":semanticCommits"],
+  "labels": ["dependencies"],
+  "rangeStrategy": "bump",
+  "packageRules": [
+    {
+      "matchManagers": ["bun"],
+      "groupName": "bun dependencies"
+    },
+    {
+      "matchPackageNames": ["typescript", "@types/node", "@types/bun"],
+      "groupName": "typescript toolchain"
+    },
+    {
+      "matchPackageNames": ["@biomejs/biome"],
+      "groupName": "biome"
+    },
+    {
+      "matchPackageNames": ["vitest", "@vitest/coverage-v8", "@playwright/test"],
+      "groupName": "test tooling"
+    }
+  ]
+}

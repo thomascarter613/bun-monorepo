@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "types": ["bun-types"],
+    "baseUrl": ".",
+    "paths": {
+      "@repo/ui": ["packages/ui/src/index.ts"],
+      "@repo/config": ["packages/config/src/index.ts"],
+      "@repo/validators": ["packages/validators/src/index.ts"],
+      "@repo/db": ["packages/db/src/index.ts"],
+      "@repo/auth": ["packages/auth/src/index.ts"],
+      "@repo/api-client": ["packages/api-client/src/index.ts"],
+      "@repo/logger": ["packages/logger/src/index.ts"],
+      "@repo/test-utils": ["packages/test-utils/src/index.ts"]
+    }
+  }
+}

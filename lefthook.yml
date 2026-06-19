@@ -1,0 +1,24 @@
+pre-commit:
+  parallel: true
+  commands:
+    biome:
+      glob: "*.{js,jsx,ts,tsx,json,jsonc,css,graphql,gql}"
+      run: bunx biome check --write {staged_files}
+      stage_fixed: true
+    secrets:
+      run: bun run security:secrets
+
+commit-msg:
+  commands:
+    commitlint:
+      run: bunx commitlint --edit {1}
+
+pre-push:
+  parallel: true
+  commands:
+    typecheck:
+      run: bun run typecheck
+    tests:
+      run: bun run test:unit
+    dependency-health:
+      run: bun run deps:check

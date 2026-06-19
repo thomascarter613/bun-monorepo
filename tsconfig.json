@@ -1,0 +1,15 @@
+{
+  "extends": "./tsconfig.base.json",
+  "include": [
+    "apps/**/*.ts",
+    "apps/**/*.tsx",
+    "packages/**/*.ts",
+    "packages/**/*.tsx",
+    "services/**/*.ts",
+    "services/**/*.tsx",
+    "tools/**/*.ts",
+    "*.config.ts",
+    "*.config.mts"
+  ],
+  "exclude": ["node_modules", "dist", "build", "coverage"]
+}

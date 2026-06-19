@@ -1,0 +1,11 @@
+title = "repo gitleaks config"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Allowed placeholder values"
+regexes = [
+  '''postgres://postgres:postgres@localhost:5432/app''',
+  '''redis://localhost:6379'''
+]

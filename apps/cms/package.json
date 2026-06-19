@@ -1,0 +1,23 @@
+{
+  "name": "@repo/cms",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "dependencies": {
+    "@payloadcms/db-postgres": "catalog:cms",
+    "@payloadcms/next": "catalog:cms",
+    "@payloadcms/payload-cloud": "catalog:cms",
+    "@payloadcms/richtext-lexical": "catalog:cms",
+    "graphql": "catalog:api",
+    "next": "catalog:docs",
+    "payload": "catalog:cms",
+    "react": "catalog:docs",
+    "react-dom": "catalog:docs",
+    "sharp": "catalog:cms"
+  },
+  "peerDependencies": {
+    "typescript": "^6.0.3"
+  }
+}
